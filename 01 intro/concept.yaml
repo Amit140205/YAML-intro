@@ -1,0 +1,119 @@
+chai_type: masala_chai
+temparature: hot
+servings: 2
+brewing_time: 5
+
+#inline comment
+# name: Amit 
+
+chai_recipe:
+  base: black_tea
+  milk: whole_milk
+
+# data type
+
+# string
+
+chai_name: masala chai
+# or
+description: "chai with cardamom & ginger"
+# or
+tagline: "best chai in the town"
+
+# multiline string : using | or >
+brewing_intruction: |
+  boil water
+  add tea leaves
+  add milk
+
+brewing_intruction_two: >
+  boil water
+  add tea leaves
+  add milk
+
+
+# number
+cups_per_day: 3
+cups_per_day_two: 3.6e+2
+cups_per_day_three: 0xFF22FF
+
+
+is_hot: true
+add_sugar: yes
+add_salt: no
+instant: on
+
+# null => null,~
+sweetner: null
+alternative_milk: ~
+
+# date time format
+time: 2025-10-07
+time_two: 2025-10-07 23:47:48
+
+# list
+spices:  
+  - ginger
+  - cloves
+  - black_pepper
+  - true
+  - 200
+
+# nested list
+chai_categories:
+  - name: traditional
+    varients:
+      - masala chai
+      - ginger chai
+      - cardamom 
+  - name: modern
+    varients:
+      - vanilla chai
+      - chocolate chai
+
+
+# object/dictionary
+masala_chai:
+  ingredients:
+    tea: black_tea
+    liquid:
+      water: 200ml
+      milk: 100ml
+  preparation:
+    duration: 5_minutes
+
+
+chai_menu:
+  - name: masala_chai
+    price: 30
+  - name: ginger chai
+    price: 20
+
+
+# using of anchor
+default_chai_base: &default_base
+  tea: black_tea
+  water: 200ml
+
+# to use this reference
+morning_chai:
+  <<: *default_base
+  milk: 100ml
+
+evening_chai:
+  <<: *default_base
+  milk: 50ml
+
+
+# explicit data typing
+# to string
+zip_code: !!str 12345
+
+# to int
+count: !!int "1234569"
+
+# set
+unique_spices: !!set
+  ? ginger
+  ? cardamom
+  ? cloves
